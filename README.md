@@ -82,7 +82,7 @@ I'm a Computer Science and Engineering student at Garden City University, passio
 
 ## 🚀 Featured Projects
 
--**Wiki-club-navigation-challenge** - An interactive Wikipedia navigation game where players race to reach target articles using internal links.
+- **Wiki-club-navigation-challenge** - An interactive Wikipedia navigation game where players race to reach target articles using internal links.
 - **TripMate AI** – AI-powered travel assistant designed to simplify travel planning.
 - **Wiki Score Collecting** - A score collection and leaderboard application designed to manage and track participant scores during events.
 - **Smart Study AI Planner** – Smart study planning and productivity application.
