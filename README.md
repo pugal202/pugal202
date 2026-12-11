@@ -82,11 +82,12 @@ I'm a Computer Science and Engineering student at Garden City University, passio
 
 ## 🚀 Featured Projects
 
+-**Wiki-club-navigation-challenge** - An interactive Wikipedia navigation game where players race to reach target articles using internal links.
 - **TripMate AI** – AI-powered travel assistant designed to simplify travel planning.
-- **ScoreManager** – Event score management and leaderboard application.
+- **Wiki Score Collecting** - A score collection and leaderboard application designed to manage and track participant scores during events.
 - **Smart Study AI Planner** – Smart study planning and productivity application.
+- **Ask Olake** - An AI-powered documentation assistant that provides answers to OLake-related queries using intelligent document retrieval and LLMs.
 - **Secure Authentication System** – Authentication-focused application.
-- **AI Sentiment Analyzer** – Exploring sentiment analysis using AI/ML.
 
 🔗 Explore more: [My GitHub Repositories](https://github.com/pugal202?tab=repositories)
 
